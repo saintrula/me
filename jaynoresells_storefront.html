@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jaynoresells | Curated Heat. Verified Authentic.</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: '#0A0A0C',
+                        charcoal: '#141418',
+                        slateDark: '#1E1E24',
+                        neon: '#39FF14',
+                        electric: '#00D2FF',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar for sleek dark aesthetic */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0A0C;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #27272A;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #39FF14;
+        }
+        .glow-neon:hover {
+            box-shadow: 0 0 20px rgba(57, 255, 20, 0.35);
+        }
+        .glow-electric:hover {
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.35);
+        }
+    </style>
+</head>
+<body class="bg-obsidian text-zinc-100 font-sans antialiased selection:bg-neon selection:text-obsidian overflow-x-hidden">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 w-full bg-obsidian/80 backdrop-blur-md border-b border-zinc-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2 group">
+                    <span class="w-3 h-3 rounded-full bg-neon inline-block group-hover:scale-125 transition-transform"></span>
+                    <span class="font-display font-extrabold text-xl md:text-2xl tracking-tight text-white">
+                        jayno<span class="text-neon">resells</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+                    <a href="#inventory" class="hover:text-neon transition-colors">Inventory</a>
+                    <a href="#about" class="hover:text-neon transition-colors">About</a>
+                    <a href="#reviews" class="hover:text-neon transition-colors">Reviews</a>
+                    <a href="#contact" class="hover:text-neon transition-colors">Contact</a>
+                </nav>
+
+                <!-- Cart Icon & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <button id="openCartBtn" class="relative p-2.5 rounded-xl bg-charcoal border border-zinc-800 hover:border-neon/60 transition-all flex items-center gap-2 group" aria-label="Open Cart">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-zinc-200 group-hover:text-neon transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                        </svg>
+                        <span id="cartCount" class="bg-neon text-obsidian text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobileMenuBtn" class="md:hidden p-2.5 rounded-xl bg-charcoal border border-zinc-800 text-zinc-200" aria-label="Toggle Menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden md:hidden bg-charcoal border-b border-zinc-800 px-4 pt-2 pb-4 space-y-2">
+            <a href="#inventory" class="block py-2 px-3 rounded-lg hover:bg-slateDark hover:text-neon transition-colors">Inventory</a>
+            <a href="#about" class="block py-2 px-3 rounded-lg hover:bg-slateDark hover:text-neon transition-colors">About</a>
+            <a href="#reviews" class="block py-2 px-3 rounded-lg hover:bg-slateDark hover:text-neon transition-colors">Reviews</a>
+            <a href="#contact" class="block py-2 px-3 rounded-lg hover:bg-slateDark hover:text-neon transition-colors">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-16 pb-20 md:pt-24 md:pb-28">
+        <!-- Ambient Background Glows -->
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-neon/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-electric/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-charcoal border border-zinc-800 text-xs font-semibold tracking-wide text-zinc-300 mb-6">
+                <span class="w-2 h-2 rounded-full bg-neon animate-pulse"></span>
+                100% AUTHENTICATED • SHIPS WORLDWIDE
+            </div>
+            
+            <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl tracking-tight text-white max-w-4xl mx-auto leading-[1.08]">
+                Curated Heat. <br class="hidden sm:block" />
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-neon via-emerald-300 to-electric">Verified Authentic.</span>
+            </h1>
+            
+            <p class="mt-6 text-base sm:text-lg text-zinc-400 max-w-2xl mx-auto leading-relaxed">
+                Your premier destination for rare sneakers, deadstock streetwear, luxury accessories, and sought-after tech. Hand-sourced, legit-checked, and priced to move.
+            </p>
+            
+            <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#inventory" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-neon text-obsidian font-bold text-sm sm:text-base hover:bg-emerald-400 glow-neon transition-all">
+                    Shop Inventory
+                </a>
+                <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-charcoal border border-zinc-700 text-white font-bold text-sm sm:text-base hover:border-electric hover:text-electric glow-electric transition-all">
+                    Sell to Us
+                </a>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="mt-14 grid grid-cols-2 sm:grid-cols-3 gap-6 max-w-2xl mx-auto pt-8 border-t border-zinc-800/80">
+                <div>
+                    <p class="font-display text-2xl sm:text-3xl font-bold text-white">1,200+</p>
+                    <p class="text-xs sm:text-sm text-zinc-500 mt-1">Items Sold</p>
+                </div>
+                <div>
+                    <p class="font-display text-2xl sm:text-3xl font-bold text-neon">100%</p>
+                    <p class="text-xs sm:text-sm text-zinc-500 mt-1">Legit Checked</p>
+                </div>
+                <div class="col-span-2 sm:col-span-1">
+                    <p class="font-display text-2xl sm:text-3xl font-bold text-electric">4.9/5</p>
+                    <p class="text-xs sm:text-sm text-zinc-500 mt-1">Buyer Rating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Inventory Section -->
+    <section id="inventory" class="py-16 md:py-24 bg-charcoal/40 border-y border-zinc-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-neon text-xs font-bold uppercase tracking-widest">Live Stock</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Featured Inventory</h2>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div id="filterTabs" class="flex flex-wrap gap-2">
+                    <button data-category="All" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-neon text-obsidian transition-all">All</button>
+                    <button data-category="Sneakers" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-charcoal border border-zinc-800 text-zinc-300 hover:border-neon/50 transition-all">Sneakers</button>
+                    <button data-category="Streetwear" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-charcoal border border-zinc-800 text-zinc-300 hover:border-neon/50 transition-all">Streetwear</button>
+                    <button data-category="Accessories" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-charcoal border border-zinc-800 text-zinc-300 hover:border-neon/50 transition-all">Accessories</button>
+                    <button data-category="Tech" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-charcoal border border-zinc-800 text-zinc-300 hover:border-neon/50 transition-all">Tech</button>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Products dynamically injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works / Trust Section -->
+    <section id="about" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-electric text-xs font-bold uppercase tracking-widest">Why jaynoresells</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Built on Trust & Speed</h2>
+                <p class="text-zinc-400 mt-3 text-sm sm:text-base">Every piece goes through a strict verification process before it ever reaches your doorstep.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-charcoal border border-zinc-800 rounded-2xl p-7 hover:border-neon/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-neon/10 border border-neon/20 flex items-center justify-center text-neon mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white">Authenticity Guaranteed</h3>
+                    <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Multi-point inspection by experienced authenticators plus digital verification tags on every high-value item.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-charcoal border border-zinc-800 rounded-2xl p-7 hover:border-electric/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-electric/10 border border-electric/20 flex items-center justify-center text-electric mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white">Fast Shipping</h3>
+                    <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Orders ship double-boxed within 24–48 business hours with full tracking and transit insurance included.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-charcoal border border-zinc-800 rounded-2xl p-7 hover:border-neon/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-neon/10 border border-neon/20 flex items-center justify-center text-neon mb-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white">Best Prices</h3>
+                    <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Direct sourcing lets us beat major marketplace fees. Looking to sell? We pay instant top-dollar cashouts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="py-16 md:py-24 bg-charcoal/40 border-y border-zinc-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-neon text-xs font-bold uppercase tracking-widest">Verified Buyers</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">What the Community Says</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-charcoal border border-zinc-800 rounded-2xl p-6">
+                    <div class="flex items-center gap-1 text-neon mb-4 text-sm">★★★★★</div>
+                    <p class="text-zinc-300 text-sm leading-relaxed">"Copped a pair of deadstock Travis Lows from jaynoresells. Shipped next day, passed CheckCheck instantly, and saved me over $100 vs StockX fees."</p>
+                    <div class="mt-5 pt-4 border-t border-zinc-800 flex items-center justify-between">
+                        <span class="font-semibold text-white text-sm">Marcus T.</span>
+                        <span class="text-xs text-zinc-500">Atlanta, GA</span>
+                    </div>
+                </div>
+
+                <div class="bg-charcoal border border-zinc-800 rounded-2xl p-6">
+                    <div class="flex items-center gap-1 text-neon mb-4 text-sm">★★★★★</div>
+                    <p class="text-zinc-300 text-sm leading-relaxed">"Super smooth selling experience too. Sold 4 Supreme hoodies and got paid out the exact same day they landed. Best reseller in the game."</p>
+                    <div class="mt-5 pt-4 border-t border-zinc-800 flex items-center justify-between">
+                        <span class="font-semibold text-white text-sm">Devon R.</span>
+                        <span class="text-xs text-zinc-500">Miami, FL</span>
+                    </div>
+                </div>
+
+                <div class="bg-charcoal border border-zinc-800 rounded-2xl p-6">
+                    <div class="flex items-center gap-1 text-neon mb-4 text-sm">★★★★★</div>
+                    <p class="text-zinc-300 text-sm leading-relaxed">"Used their sourcing form for a specific Chrome Hearts cap and they tracked it down within a week. Communication was 10/10 throughout."</p>
+                    <div class="mt-5 pt-4 border-t border-zinc-800 flex items-center justify-between">
+                        <span class="font-semibold text-white text-sm">Chloe K.</span>
+                        <span class="text-xs text-zinc-500">New York, NY</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Inquiry Section -->
+    <section id="contact" class="py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-charcoal border border-zinc-800 rounded-3xl p-6 sm:p-10 md:p-12">
+                <div class="text-center mb-8">
+                    <span class="text-electric text-xs font-bold uppercase tracking-widest">Sourcing & Buyouts</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Sell to Us or Request Sourcing</h2>
+                    <p class="text-zinc-400 text-sm sm:text-base mt-2">Looking for a grail or want to cash out your closet? Drop the details below.</p>
+                </div>
+
+                <form id="inquiryForm" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-semibold text-zinc-400 uppercase tracking-wider mb-2">Your Name</label>
+                            <input type="text" required placeholder="Jordan Lee" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-zinc-800 text-white placeholder-zinc-600 focus:outline-none focus:border-neon transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-zinc-400 uppercase tracking-wider mb-2">Email or Instagram</label>
+                            <input type="text" required placeholder="@yourhandle or email" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-zinc-800 text-white placeholder-zinc-600 focus:outline-none focus:border-neon transition-colors">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-zinc-400 uppercase tracking-wider mb-2">Inquiry Type</label>
+                        <select class="w-full px-4 py-3 rounded-xl bg-obsidian border border-zinc-800 text-white focus:outline-none focus:border-neon transition-colors">
+                            <option value="sell">Sell an Item (Instant Cashout)</option>
+                            <option value="source">Request Sourcing (Find My Grail)</option>
+                            <option value="trade">Trade / Bundle Inquiry</option>
+                            <option value="general">General Question</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-zinc-400 uppercase tracking-wider mb-2">Item Details (Model, Size, Condition, Asking Price)</label>
+                        <textarea rows="4" required placeholder="e.g., Jordan 4 Retro Bred Reimagined, Size 10.5, DS OG All..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-zinc-800 text-white placeholder-zinc-600 focus:outline-none focus:border-neon transition-colors"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 rounded-xl bg-neon text-obsidian font-bold text-sm sm:text-base hover:bg-emerald-400 glow-neon transition-all">
+                        Send Inquiry
+                    </button>
+                </form>
+
+                <!-- Success Message Banner (hidden by default) -->
+                <div id="formSuccess" class="hidden mt-6 p-4 rounded-xl bg-neon/10 border border-neon/30 text-neon text-sm font-medium text-center">
+                    Got it! Your inquiry has been received. jaynoresells will hit you back within 24 hours.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-800 bg-obsidian py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-neon"></span>
+                <span class="font-display font-bold text-lg text-white">jayno<span class="text-neon">resells</span></span>
+            </div>
+            
+            <div class="flex items-center gap-6 text-sm text-zinc-400">
+                <a href="#" class="hover:text-neon transition-colors">Instagram</a>
+                <a href="#" class="hover:text-neon transition-colors">TikTok</a>
+                <a href="#" class="hover:text-neon transition-colors">Twitter / X</a>
+            </div>
+
+            <p class="text-xs text-zinc-500">© 2026 jaynoresells. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Slide-Out Shopping Cart Drawer -->
+    <div id="cartOverlay" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+    <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-charcoal border-l border-zinc-800 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-5 border-b border-zinc-800 flex items-center justify-between">
+            <h3 class="font-display text-xl font-bold text-white">Your Cart</h3>
+            <button id="closeCartBtn" class="p-2 rounded-lg hover:bg-slateDark text-zinc-400 hover:text-white transition-colors" aria-label="Close Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Cart Items Container -->
+        <div id="cartItems" class="flex-1 overflow-y-auto p-5 space-y-4">
+            <!-- Dynamically populated -->
+        </div>
+
+        <!-- Cart Footer -->
+        <div class="p-5 border-t border-zinc-800 bg-obsidian/50 space-y-4">
+            <div class="flex items-center justify-between text-sm">
+                <span class="text-zinc-400">Subtotal</span>
+                <span id="cartSubtotal" class="font-display text-xl font-bold text-white">$0</span>
+            </div>
+            <p class="text-xs text-zinc-500">Free insured shipping calculated at checkout.</p>
+            <button id="checkoutBtn" class="w-full py-3.5 rounded-xl bg-neon text-obsidian font-bold text-sm hover:bg-emerald-400 glow-neon transition-all">
+                Proceed to Checkout
+            </button>
+        </div>
+    </aside>
+
+    <!-- Toast Notification Container -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-charcoal border border-neon/50 text-white px-5 py-3 rounded-xl shadow-2xl text-sm font-medium z-50 opacity-0 pointer-events-none transition-all duration-300">
+        Added to cart!
+    </div>
+
+    <!-- Application JavaScript -->
+    <script>
+        // Sample Inventory Data
+        const inventory = [
+            {
+                id: 1,
+                name: "Jordan 1 Retro Low OG SP Travis Scott",
+                category: "Sneakers",
+                condition: "Deadstock (DS)",
+                size: "US 10.5",
+                price: 680,
+                image: "https://placehold.co/600x480/141418/39FF14?text=Jordan+1+Low"
+            },
+            {
+                id: 2,
+                name: "Supreme Box Logo Hoodie (FW23)",
+                category: "Streetwear",
+                condition: "Deadstock",
+                size: "Large",
+                price: 340,
+                image: "https://placehold.co/600x480/141418/00D2FF?text=Supreme+Bogo"
+            },
+            {
+                id: 3,
+                name: "Chrome Hearts Horseshoe Trucker Cap",
+                category: "Accessories",
+                condition: "VNDS 9.5/10",
+                size: "OS",
+                price: 420,
+                image: "https://placehold.co/600x480/141418/39FF14?text=CH+Trucker"
+            },
+            {
+                id: 4,
+                name: "Sony PlayStation 5 Pro (2TB)",
+                category: "Tech",
+                condition: "Brand New Sealed",
+                size: "Console",
+                price: 720,
+                image: "https://placehold.co/600x480/141418/00D2FF?text=PS5+Pro"
+            },
+            {
+                id: 5,
+                name: "Nike Dunk Low Retro Panda",
+                category: "Sneakers",
+                condition: "Deadstock (DS)",
+                size: "US 9",
+                price: 125,
+                image: "https://placehold.co/600x480/141418/39FF14?text=Dunk+Low"
+            },
+            {
+                id: 6,
+                name: "Essentials Fear of God Track Set",
+                category: "Streetwear",
+                condition: "Deadstock",
+                size: "Medium",
+                price: 210,
+                image: "https://placehold.co/600x480/141418/00D2FF?text=Essentials+Set"
+            },
+            {
+                id: 7,
+                name: "Apple AirPods Max (Midnight)",
+                category: "Tech",
+                condition: "Open Box 10/10",
+                size: "OS",
+                price: 460,
+                image: "https://placehold.co/600x480/141418/39FF14?text=AirPods+Max"
+            },
+            {
+                id: 8,
+                name: "Goyard Saint Sulpice Card Holder",
+                category: "Accessories",
+                condition: "Brand New",
+                size: "OS",
+                price: 540,
+                image: "https://placehold.co/600x480/141418/00D2FF?text=Goyard+Card"
+            }
+        ];
+
+        let cart = [];
+        let activeCategory = 'All';
+
+        // DOM Elements
+        const productGrid = document.getElementById('productGrid');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const cartDrawer = document.getElementById('cartDrawer');
+        const cartOverlay = document.getElementById('cartOverlay');
+        const openCartBtn = document.getElementById('openCartBtn');
+        const closeCartBtn = document.getElementById('closeCartBtn');
+        const cartItemsContainer = document.getElementById('cartItems');
+        const cartCount = document.getElementById('cartCount');
+        const cartSubtotal = document.getElementById('cartSubtotal');
+        const checkoutBtn = document.getElementById('checkoutBtn');
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const inquiryForm = document.getElementById('inquiryForm');
+        const formSuccess = document.getElementById('formSuccess');
+        const toast = document.getElementById('toast');
+
+        // Show Toast Message
+        function showToast(message) {
+            toast.textContent = message;
+            toast.classList.remove('opacity-0', 'pointer-events-none');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'pointer-events-none');
+            }, 2200);
+        }
+
+        // Render Products Based on Filter
+        function renderProducts() {
+            const filtered = activeCategory === 'All'
+                ? inventory
+                : inventory.filter(item => item.category === activeCategory);
+
+            productGrid.innerHTML = filtered.map(item => `
+                <div class="bg-charcoal border border-zinc-800 rounded-2xl overflow-hidden flex flex-col hover:border-neon/50 transition-all group">
+                    <div class="relative overflow-hidden aspect-[5/4] bg-obsidian">
+                        <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-obsidian/80 backdrop-blur-sm border border-zinc-700 text-[11px] font-semibold text-zinc-200">
+                            ${item.condition}
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-zinc-500 mb-1.5">
+                                <span>${item.category}</span>
+                                <span class="text-electric font-medium">Size: ${item.size}</span>
+                            </div>
+                            <h3 class="font-display font-bold text-white text-base leading-snug line-clamp-2">${item.name}</h3>
+                        </div>
+                        <div class="mt-5 flex items-center justify-between gap-3">
+                            <span class="font-display font-extrabold text-xl text-white">$${item.price}</span>
+                            <button onclick="addToCart(${item.id})" class="px-4 py-2.5 rounded-xl bg-slateDark border border-zinc-700 text-xs font-bold text-white hover:bg-neon hover:text-obsidian hover:border-neon transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Filter Tab Click Handlers
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                activeCategory = btn.dataset.category;
+                filterBtns.forEach(b => {
+                    b.className = 'filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-charcoal border border-zinc-800 text-zinc-300 hover:border-neon/50 transition-all';
+                });
+                btn.className = 'filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-neon text-obsidian transition-all';
+                renderProducts();
+            });
+        });
+
+        // Add Item to Cart
+        window.addToCart = function(productId) {
+            const product = inventory.find(p => p.id === productId);
+            if (!product) return;
+
+            const existing = cart.find(c => c.id === productId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...product, qty: 1 });
+            }
+            updateCartUI();
+            showToast(`Added "${product.name}" to cart`);
+        };
+
+        // Remove Item from Cart
+        window.removeFromCart = function(productId) {
+            cart = cart.filter(c => c.id !== productId);
+            updateCartUI();
+        };
+
+        // Update Cart UI & Totals
+        function updateCartUI() {
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            cartCount.textContent = totalItems;
+            cartSubtotal.textContent = `$${totalPrice.toLocaleString()}`;
+
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
+                        <p class="text-zinc-500 text-sm">Your cart is currently empty.</p>
+                        <button onclick="toggleCart(false)" class="mt-4 text-neon text-sm font-semibold hover:underline">Browse Inventory</button>
+                    </div>
+                `;
+                return;
+            }
+
+            cartItemsContainer.innerHTML = cart.map(item => `
+                <div class="flex gap-4 bg-obsidian border border-zinc-800 rounded-xl p-3">
+                    <img src="${item.image}" alt="${item.name}" class="w-20 h-20 object-cover rounded-lg flex-shrink-0">
+                    <div class="flex-1 min-w-0">
+                        <h4 class="font-display font-bold text-sm text-white truncate">${item.name}</h4>
+                        <p class="text-xs text-zinc-500 mt-0.5">${item.size} • Qty: ${item.qty}</p>
+                        <div class="mt-2 flex items-center justify-between">
+                            <span class="font-bold text-neon text-sm">$${(item.price * item.qty).toLocaleString()}</span>
+                            <button onclick="removeFromCart(${item.id})" class="text-xs text-zinc-500 hover:text-red-400 transition-colors">Remove</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Toggle Cart Drawer
+        function toggleCart(open) {
+            if (open) {
+                cartOverlay.classList.remove('hidden');
+                cartDrawer.classList.remove('translate-x-full');
+            } else {
+                cartOverlay.classList.add('hidden');
+                cartDrawer.classList.add('translate-x-full');
+            }
+        }
+
+        openCartBtn.addEventListener('click', () => toggleCart(true));
+        closeCartBtn.addEventListener('click', () => toggleCart(false));
+        cartOverlay.addEventListener('click', () => toggleCart(false));
+
+        // Checkout Demo Action
+        checkoutBtn.addEventListener('click', () => {
+            if (cart.length === 0) {
+                showToast('Your cart is empty!');
+                return;
+            }
+            showToast('Redirecting to secure checkout...');
+            setTimeout(() => {
+                cart = [];
+                updateCartUI();
+                toggleCart(false);
+            }, 1500);
+        });
+
+        // Mobile Menu Toggle
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Inquiry Form Submission
+        inquiryForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            inquiryForm.reset();
+            formSuccess.classList.remove('hidden');
+            setTimeout(() => {
+                formSuccess.classList.add('hidden');
+            }, 5000);
+        });
+
+        // Initial Render
+        renderProducts();
+        updateCartUI();
+    </script>
+</body>
+</html>
